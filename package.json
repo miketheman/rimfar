@@ -14,7 +14,7 @@
   },
   "bin": "./bin.js",
   "dependencies": {
-    "glob": "^13.0.6"
+    "glob": "^15.0.0"
   },
   "files": [
     "LICENSE",
